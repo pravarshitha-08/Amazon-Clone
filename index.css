@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+/* top */
+.navbar {
+    height: 60px;
+    background-color: #0F1111;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; 
+}
+/* box - 1 */
+.navlogo{
+    height: 50px;
+    width: 110px;
+}
+.logo{
+    background-image: url("amazon_logo.jpg");
+    background-size: cover;
+    height: 50px;
+    width: 100%; 
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border-radius: 2px;
+    border: 1px solid white;
+}
+/* box - 2 */
+.navaddress {
+    height: 50px;
+    width: 88px;
+}
+.add-first {
+    color: #CCCCCC;
+    font-size: 0.75rem;
+    margin-left: 16px;
+    margin-top: 9px;
+}
+.add-second {
+    font-size: 1rem;
+    padding-right: 10px;
+}
+.addicon {
+    font-size: 1rem;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+}
+/* box - 3 */
+.nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #febd68;
+    width: 640px;
+    height: 40px;
+    border-radius: 4px;
+}
+.nav-search:hover{
+    border: 3px solid orange;
+}
+.search-select {
+    background-color: #e6e6e6;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.search-input {
+    width: 100%;
+    border: none;
+    font-size: 1rem;
+}
+.search-icon {
+    width: 50px;
+    color: #0F1111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+/* box - 4 */
+.nav-language {
+    height: 45px;
+    width: 3.5rem;
+}
+.flag-icon {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+.language {
+    background-color: #0F1111;
+    color: white;
+    border: none;
+    margin-top: 2px;
+}
+/* box - 5 */
+.nav-signin {
+    height: 50px;
+    width: 113px;
+}
+.first {
+    font-size: 12px;
+    margin-top: 8px;
+}
+.second {
+    font-size: 14px;
+    font-weight: 600;
+}
+/* box - 6 */
+.nav-orders {
+    height: 50px;
+    width: 76px;
+}
+/* box - 7 */
+.nav-cart {
+    display: flex;
+    align-items: flex-end;
+}
+.cart-icon {
+    font-size: 31px;
+}
+.cart{
+    font-size: 14px;
+    font-weight: 600;
+}
+/* panel */
+.panel {
+    background-color: #222f3d;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 40px;
+}
+.panel-options p {
+    margin-left: 15px;
+    display: inline;
+}
+.size {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+/* hero - section */
+
+.hero {
+    height: 350px;
+    background-image: url("amazonbackgroundimage.jpg");
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-size: 14px;
+}
+.heromessage {
+    background-color: white;
+    height: 40px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.heromessage a{
+    color: #007185;
+}
+.heromessage a:hover{
+    text-decoration: underline;
+    color: #063841;
+}
+/* shopsection */
+.shopsection {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: #e2e7e6;
+}
+.box {
+    height: 385px;
+    width: 312px;
+    background-color: white;
+    padding: 20px 0px 15px 0px;
+    margin-top: 16px;
+}
+.box-content {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+h2 {
+    font-size: 21px;
+}
+.downline {
+    color: #2162a1;
+    font-size: 13px;
+}
+.box1-image{
+    height: 303px;
+    background-image: url("box-1.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box2-image {
+    height: 280.5px;
+    background-image: url("box-2.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box3-image {
+    height: 303px;
+    background-image: url("box-3.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box4-image {
+   height: 280.5px;
+    background-image: url("box-4.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box5-image {
+   height: 303px;
+    background-image: url("box-5.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box6-image {
+    height: 280.5px;
+    background-image: url("box-6.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box7-image {
+    height: 303px;
+    background-image: url("box-7.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+.box8-image {
+    height: 303px;
+    background-image: url("box-8.jpg");
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+/* footer*/
+
+footer {
+    margin-top: 15px;
+    height: 970.375px;
+}
+/* part - 1 */
+.foot-panel1 {
+    height: 50px;
+    font-size: 13px;
+    color: white;
+    background-color: #37475a;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+/* part - 2 */
+.foot-panel2 {
+    background-color: #222f3d;
+    color: #dddddd;
+    height: 380px;
+}
+.foot-panel2-one {
+    display: flex;
+    justify-content: space-around;
+}
+.foot-panel2 a {
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+.foot-panel2 a:hover{
+    text-decoration: underline;
+}
+.firstline {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+hr {
+    height: 1px;
+    background-color: #3a4553;
+    margin-top: 40px;
+    border: none;
+}
+.foot-panel2-second {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.logo2{
+    background-image: url("logo2.png");
+    background-size: contain;
+    height: 50px;
+    width: 110px;
+    margin-top: 20px; 
+}
+.eng {
+    height: 34px;
+    width: 132px;
+    border: 1px solid #848688;
+    border-radius: 3px;
+    color: #cccccc;
+    font-size: 13px;
+    margin-left: 10rem;
+    margin-top: 19px;
+    display: flex;
+    align-items: center;
+}
+/* part - 3 */
+.foot-panel3 {
+    background-color: #131A22;
+    color:#DDD;
+    text-align: center;
+    font-size: 12px;
+    height: 37px;
+    padding: 10px 0px 30px 0px;
+}
+.pages {
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.pages a {
+    font-size: 12px;
+    margin-right: 1rem;
+}
+.pages a:hover {
+    text-decoration: underline;
+}
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
